@@ -1,0 +1,165 @@
+    body {
+      margin: 0;
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: url("87+ Tulipanes Wallpapers _ Free download _ Best Collection.jpg") no-repeat center center/cover;
+      font-family: "Poppins", sans-serif;
+      position: relative;
+    }
+
+    /* Luciérnagas */
+    .firefly {
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      background: rgba(255, 255, 180, 0.9);
+      border-radius: 50%;
+      box-shadow: 0 0 8px 3px rgba(255, 255, 180, 0.7);
+      animation: move 10s infinite ease-in-out alternate;
+      z-index: 1;
+    }
+    @keyframes move {
+      from { transform: translate(0, 0); }
+      to { transform: translate(50vw, 50vh); }
+    }
+
+    /* Contenedor de carga */
+    .loader-container {
+      text-align: center;
+      color: white;
+      z-index: 2;
+      position: relative;
+    }
+
+    .hearts {
+      font-size: 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .loading-text {
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin: 0 15px;
+      text-shadow: 1px 1px 3px black;
+      color: #fff4fa;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+      0% { opacity: 1; }
+      50% { opacity: 0.5; }
+      100% { opacity: 1; }
+    }
+
+    /* Barra rectangular con brillo */
+    .progress-bar {
+      width: 80vw;
+      max-width: 450px;
+      height: 30px;
+      background: rgba(255, 255, 255, 0.2);
+      border: 2px solid #ff5aa4;
+      border-radius: 5px;
+      overflow: hidden;
+      margin: auto;
+      position: relative;
+    }
+
+    .progress {
+      height: 100%;
+      width: 0;
+      background: linear-gradient(90deg, #ff5aa4, #ff94c2, #ff5aa4);
+      animation: shine 2s linear infinite;
+      transition: width 0.1s linear;
+    }
+
+    @keyframes shine {
+      0% { filter: brightness(1); }
+      50% { filter: brightness(1.8); }
+      100% { filter: brightness(1); }
+    }
+
+    .percentage {
+      margin-top: 10px;
+      font-size: 1.2rem;
+      font-weight: bold;
+      text-shadow: 1px 1px 3px black;
+    }
+
+    /* Botón final */
+    .love-button {
+      display: none;
+      margin-top: 20px;
+      padding: 12px 25px;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      color: white;
+      background: #ff5aa4;
+      box-shadow: 0 0 20px #ff94c2, 0 0 40px #ff5aa4;
+      animation: fadeIn 1s ease forwards;
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.8); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    /* Explosión de corazones */
+    .explosion {
+      position: absolute;
+      font-size: 1.5rem;
+      color: #ff5aa4;
+      animation: explode 1s forwards;
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    @keyframes explode {
+      from { opacity: 1; transform: translate(0,0) scale(1); }
+      to { opacity: 0; transform: translate(var(--x), var(--y)) scale(2); }
+    }
+
+     /* Pantalla de transición */
+  .transition-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at center, rgba(255,90,164,0.7), rgba(255,148,194,0.9), rgba(0,0,0,1));
+    opacity: 0;
+    pointer-events: none;
+    z-index: 999;
+    transition: opacity 1.5s ease-in-out;
+  }
+  .transition-active {
+    opacity: 1;
+    pointer-events: all;
+  }
+
+/* Mensaje romántico tipo título */
+.gift-message {
+  text-align: center;
+  font-size: 2.5rem;
+  font-family: 'Great Vibes', cursive;
+  color: #fff;
+  text-shadow: 0 0 10px #ff69b4, 0 0 20px #ff1493;
+  margin-bottom: 15px;
+  animation: glow 1.5s infinite alternate;
+}
+
+/* Efecto de iluminación */
+@keyframes glow {
+  from { text-shadow: 0 0 15px #ff5aa4, 0 0 30px #ff94c2, 0 0 45px #ffb6d9; }
+  to { text-shadow: 0 0 25px #fff0f6, 0 0 50px #ff94c2, 0 0 70px #ff5aa4; }
+
+}
+
